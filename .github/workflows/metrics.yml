@@ -14,6 +14,7 @@ jobs:
   metrics:
     runs-on: ubuntu-latest
     steps:
+      # Terminal-Look
       - name: Overview
         uses: lowlighter/metrics@latest
         with:
@@ -57,3 +58,43 @@ jobs:
           template: terminal
           base: ""
           plugin_lines: yes
+
+      # Classic-Look, weil im Terminal-Template nicht verfügbar
+      - name: Topics
+        continue-on-error: true
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/topics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: jbkunama1
+          template: classic
+          base: ""
+          plugin_topics: yes
+          plugin_topics_mode: icons
+          plugin_topics_sort: stars
+          plugin_topics_limit: 15
+
+      - name: Achievements
+        continue-on-error: true
+        uses: lowlighter/metrics@master
+        with:
+          filename: metrics/achievements.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: jbkunama1
+          template: classic
+          base: ""
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+
+      - name: Habits
+        continue-on-error: true
+        uses: lowlighter/metrics@master
+        with:
+          filename: metrics/habits.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: jbkunama1
+          template: classic
+          base: ""
+          plugin_habits: yes
+          plugin_habits_charts: yes
+          plugin_habits_facts: yes
