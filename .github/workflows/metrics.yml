@@ -21,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      # Terminal-Look
       - name: Overview
         uses: lowlighter/metrics@latest
         with:
@@ -69,48 +70,33 @@ jobs:
           base: ""
           plugin_lines: yes
 
-      - name: Topics
+      - name: Traffic
         continue-on-error: true
         uses: lowlighter/metrics@latest
         with:
-          filename: topics.svg
+          filename: traffic.svg
           output_action: none
           token: ${{ secrets.METRICS_TOKEN }}
           user: jbkunama1
-          template: classic
-          base: ""
-          plugin_topics: yes
-          plugin_topics_mode: icons
-          plugin_topics_sort: stars
-          plugin_topics_limit: 15
+          template: terminal
+          base: repositories
+          plugin_traffic: yes
 
-      - name: Achievements
+      # Classic-Look
+      - name: Follow-up
         continue-on-error: true
-        uses: lowlighter/metrics@master
+        uses: lowlighter/metrics@latest
         with:
-          filename: achievements.svg
+          filename: followup.svg
           output_action: none
           token: ${{ secrets.METRICS_TOKEN }}
           user: jbkunama1
           template: classic
           base: ""
-          plugin_achievements: yes
-          plugin_achievements_display: compact
+          plugin_followup: yes
+          plugin_followup_sections: repositories, user
 
-      - name: Habits
-        continue-on-error: true
-        uses: lowlighter/metrics@master
-        with:
-          filename: habits.svg
-          output_action: none
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: jbkunama1
-          template: classic
-          base: ""
-          plugin_habits: yes
-          plugin_habits_charts: yes
-          plugin_habits_facts: yes
-
+      # Gesammelter Commit
       - name: Commit renders
         if: always()
         run: |
