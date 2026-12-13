@@ -14,5 +14,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ... not funny
 
 ---
-
-![Metrics](github-metrics.svg)
+<p align="center"><img src="./metrics/overview.svg" /></p>
+<p align="center"><img src="./metrics/isocalendar.svg" /></p>
+<p align="center"><img src="./game.gif" /></p>
+<p align="center">
+  <img src="./metrics/languages.svg" width="49%" />
+  <img src="./metrics/lines.svg" width="49%" />
+</p>
