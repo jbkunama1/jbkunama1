@@ -21,6 +21,5 @@ Here are some ideas to get you started:
   <img src="./metrics/languages.svg" width="49%" />
   <img src="./metrics/lines.svg" width="49%" />
 </p>
-<p align="center"><img src="./metrics/topics.svg" /></p>
-<p align="center"><img src="./metrics/achievements.svg" /></p>
-<p align="center"><img src="./metrics/habits.svg" /></p>
+<p align="center"><img src="./metrics/traffic.svg" /></p>
+<p align="center"><img src="./metrics/followup.svg" /></p>
