@@ -33,7 +33,7 @@
         </div>
       </div>
 
-<pre><div class="stdin"><span class="ps1-path">jbkunama1@metrics</span>:<span class="ps1-location">~</span># ls -lh github/repositories</div><div class="stdout">Total 145 repositories - 1.11 GB
+<pre><div class="stdin"><span class="ps1-path">jbkunama1@metrics</span>:<span class="ps1-location">~</span># ls -lh github/repositories</div><div class="stdout">Total 147 repositories - 1.12 GB
 ----  <b>     </b>  views <span class="error">(Insufficient token scopes)</span>
 -r--  <b>    0</b>  stargazers
 -r--  <b>    0</b>  forks
